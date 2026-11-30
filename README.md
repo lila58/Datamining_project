@@ -2,7 +2,7 @@
 
 Sujet 4 : vélos en libre-service. Citycycle exploite 1 800 vélos sur 140 stations. Neuf questions de la direction, une réponse chiffrée et une recommandation pour chacune.
 
-**Équipe** : _[Nom Prénom]_ (Q1, Q2, Q9) ·Ouedraogo Jalila (Q3, Q4) · _[Nom Prénom]_ (Q5, Q6) · Ba Hadiza Hamidou (Q7, Q8)
+**Équipe** : Ahmed Reyane (Q1, Q2, Q9) ·Ouedraogo Jalila (Q3, Q4) · Jack Byszewski (Q5, Q6) · Ba Hadiza Hamidou (Q7, Q8)
 
 ## Organisation du dépôt
 
@@ -15,7 +15,7 @@ notebooks/       un notebook par partie
   Q3_Q4.ipynb
   Q5_Q6_abonnes.ipynb
   Q7_Q8_stations.ipynb
-src/nettoyage.py fonction de nettoyage utilisée par Q1, Q2 et Q9
+src/nettoyage.py fonction de nettoyage utilisée par Q1, Q2, Q7, Q8 et Q9
 README_*.md      le détail de la démarche de chaque partie
 requirements.txt bibliothèques nécessaires
 ```
@@ -29,7 +29,7 @@ requirements.txt bibliothèques nécessaires
 | Stations (140) | aucun doublon, aucune valeur manquante | gardé tel quel ; capacité convertie en entier |
 | Trajets (760) | 60 doublons exacts | supprimés partout : 700 trajets |
 | Trajets | 3 distances de −1 km, 3 durées de 1 440 min | toutes les parties gardent ces trajets, car le départ a bien eu lieu, et neutralisent seulement la valeur fausse quand elle est utilisée : 700 trajets partout |
-| Trajets | 14 températures et 14 abonnements manquants | non inventés : laissés vides, ou « inconnu » en Q7/Q8 |
+| Trajets | 14 températures et 14 abonnements manquants | non inventés : laissés vides ; en Q7/Q8, température remplacée par la médiane et abonnement par « inconnu » |
 | Trajets | pas de dates ; températures très différentes pour un même jour | plusieurs semaines mélangées : hypothèse d'une semaine représentative |
 | Abonnés (500) | aucun doublon, aucune valeur impossible | gardé tel quel |
 
