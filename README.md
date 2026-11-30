@@ -78,7 +78,6 @@ Chaque partie a nettoyé selon les colonnes qu'elle utilise. Aucune de ces déci
 - **Conclusion** : le Nord-Ouest et le Sud-Est sont les secteurs à étudier. Une zone mal desservie ne prouve pas qu'une demande existe.
 - **Recommandation** : tester une station temporaire de 10 bornes pendant quatre semaines avant d'investir.
 
-## Synthèse pour la collectivité
 ## Synthèse stratégique et recommandations
 
 Les différentes analyses montrent que Citycycle doit en priorité améliorer la gestion de son réseau existant avant d'engager de nouveaux investissements.
