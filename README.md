@@ -78,8 +78,39 @@ Chaque partie a nettoyé selon les colonnes qu'elle utilise. Aucune de ces déci
 - **Conclusion** : le Nord-Ouest et le Sud-Est sont les secteurs à étudier. Une zone mal desservie ne prouve pas qu'une demande existe.
 - **Recommandation** : tester une station temporaire de 10 bornes pendant quatre semaines avant d'investir.
 
-## Synthèse pour la collectivité
+## Synthèse stratégique et recommandations
 
+Les différentes analyses montrent que Citycycle doit en priorité améliorer la gestion de son réseau existant avant d'engager de nouveaux investissements.
+
+### 1. Optimiser le rééquilibrage des stations (Q1, Q7, Q8)
+
+Les gares concentrent près de 34 % des interventions alors qu'elles représentent seulement 15 % des stations. Le clustering permet également d'identifier différents profils de stations et d'adapter les interventions à leurs caractéristiques.
+
+Nous recommandons de mettre en place un suivi des stocks pendant quatre semaines et de tester une nouvelle répartition des interventions. Si les besoins réels des gares le permettent, environ 158 interventions mensuelles pourraient être réallouées, soit 22 % du total actuel.
+
+### 2. Anticiper les périodes de forte demande (Q2, Q3, Q4)
+
+Sous une hypothèse d'exposition uniforme, les heures de pointe enregistrent environ deux fois plus de trajets par heure. Les prévisions par zone sont également plus pertinentes que les prévisions individuelles par station dans notre échantillon.
+
+Citycycle devrait renforcer la disponibilité des vélos entre 7 h et 9 h et entre 16 h et 19 h, en adaptant les interventions selon les jours et les zones géographiques.
+
+### 3. Améliorer la fidélisation des abonnés (Q5, Q6)
+
+Les abonnés qui utilisent peu le service ou signalent plusieurs incidents présentent un risque de non-renouvellement plus élevé.
+
+Nous recommandons de cibler en priorité les 119 abonnés identifiés comme les plus à risque par le modèle, plutôt que de contacter les utilisateurs au hasard. Sous les hypothèses financières retenues, le coût d'une relance devrait rester inférieur à 6,55 € par contact.
+
+### 4. Développer progressivement le réseau (Q9)
+
+Le Nord-Ouest et le Sud-Est présentent des zones éloignées des stations existantes.
+
+Avant d'investir dans de nouvelles infrastructures, nous proposons de tester une station temporaire de 10 bornes pendant quatre semaines et d'évaluer sa fréquentation par rapport aux stations existantes.
+
+### Conclusion générale
+
+Citycycle devrait d'abord améliorer la disponibilité de ses vélos, optimiser ses interventions et renforcer la fidélisation de ses abonnés. L'expansion du réseau doit ensuite être envisagée progressivement, en fonction des résultats obtenus.
+
+La collecte de données datées, des stocks de vélos par station et des conditions météorologiques permettra de confirmer les recommandations et de mesurer leur efficacité.
 
 
 ## Limites communes
