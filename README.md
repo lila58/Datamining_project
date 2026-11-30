@@ -2,7 +2,7 @@
 
 Sujet 4 : vélos en libre-service. Citycycle exploite 1 800 vélos sur 140 stations. Neuf questions de la direction, une réponse chiffrée et une recommandation pour chacune.
 
-**Équipe** : _[Nom Prénom]_ (Q1, Q2, Q9) · _[Nom Prénom]_ (Q3, Q4) · _[Nom Prénom]_ (Q5, Q6) · _[Nom Prénom]_ (Q7, Q8)
+**Équipe** : _[Nom Prénom]_ (Q1, Q2, Q9) ·Ouedraogo Jalila (Q3, Q4) · _[Nom Prénom]_ (Q5, Q6) · Ba Hadiza Hamidou (Q7, Q8)
 
 ## Organisation du dépôt
 
