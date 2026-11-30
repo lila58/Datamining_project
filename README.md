@@ -28,7 +28,7 @@ requirements.txt bibliothèques nécessaires
 |---|---|---|
 | Stations (140) | aucun doublon, aucune valeur manquante | gardé tel quel ; capacité convertie en entier |
 | Trajets (760) | 60 doublons exacts | supprimés partout : 700 trajets |
-| Trajets | 3 distances de −1 km, 3 durées de 1 440 min | Q7/Q8 retire ces 6 trajets (elle utilise la durée) ; Q1, Q2, Q3, Q4 et Q9 gardent les trajets, car le départ a bien eu lieu, et neutralisent seulement la valeur fausse quand elle est utilisée |
+| Trajets | 3 distances de −1 km, 3 durées de 1 440 min | toutes les parties gardent ces trajets, car le départ a bien eu lieu, et neutralisent seulement la valeur fausse quand elle est utilisée : 700 trajets partout |
 | Trajets | 14 températures et 14 abonnements manquants | non inventés : laissés vides, ou « inconnu » en Q7/Q8 |
 | Trajets | pas de dates ; températures très différentes pour un même jour | plusieurs semaines mélangées : hypothèse d'une semaine représentative |
 | Abonnés (500) | aucun doublon, aucune valeur impossible | gardé tel quel |
@@ -66,12 +66,12 @@ Chaque partie a nettoyé selon les colonnes qu'elle utilise. Aucune de ces déci
 - **Conclusion** : en contactant les 119 abonnés les plus à risque, on touche la moitié des partants (contre 180 au hasard). Avec un abonnement à 40 € et une relance sur deux réussie (hypothèses), l'action est rentable sous 6,55 € par contact.
 
 ### Q7 — Combien de types de stations existe-t-il, et qu'est-ce qui les caractérise ?
-- **Méthode** : K-Means sur 7 variables standardisées (fréquentation, solde, part des départs le matin et l'après-midi, capacité, altitude, interventions) ; k = 3 choisi par la silhouette.
-- **Conclusion** : trois types — « départ du matin » (69 stations), « départ de l'après-midi » (54), « gares » (17, environ 12 interventions par mois). Les groupes sont peu séparés (silhouette ≈ 0,14) : ce sont des tendances.
+- **Méthode** : K-Means sur 7 variables standardisées (fréquentation, solde, part des départs le matin et l'après-midi, capacité, altitude, interventions) ; k = 3, car la silhouette hésite entre 3, 5 et 7 et k = 3 évite de trop petits groupes.
+- **Conclusion** : trois types — « départ du matin » (69 stations), « départ de l'après-midi » (55), « gares » (16, environ 12,6 interventions par mois). Les groupes sont peu séparés (silhouette ≈ 0,14) : ce sont des tendances.
 
 ### Q8 — Quelle politique de rééquilibrage pour chaque type ?
 - **Conclusion** : apporter des vélos avant 7 h et vers 11 h dans les gares, avant 15 h dans les stations « départ de l'après-midi », et retirer le surplus le soir des stations « départ du matin ». Le problème n'est pas le nombre de vélos mais leur répartition.
-- **Recommandation** : un passage à 7 h ciblé sur les gares et une liste de stations à surveiller, à confirmer avec des données datées.
+- **Recommandation** : un passage à 7 h ciblé sur 30 stations (les 16 gares et les 14 stations « départ du matin » qui perdent le plus de vélos) au lieu de 140, soit environ 79 % d'arrêts en moins ; scénario à confirmer avec des données datées.
 
 ### Q9 — Où ouvrir des stations ?
 - **Méthode** : carte des départs et arrivées, distance de chaque station à sa plus proche voisine, grille pour repérer les zones peu desservies.
