@@ -68,6 +68,8 @@ Garder une marge jusqu'au pic observé par zone, puisque la prévision ne voit p
 
 Collecter des trajets datés sur plusieurs mois, avec la météo du jour, pour tester la prévision les jours fériés et les jours de pluie.
 
+Relier les trajets aux abonnés, avec un identifiant anonymisé (RGPD), pour repérer les usagers réguliers et prévoir leurs trajets.
+
 ## Outils utilisés
 
 - Python
